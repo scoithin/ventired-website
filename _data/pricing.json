@@ -1,0 +1,41 @@
+{
+  "diagnostic": {
+    "price": "$250",
+    "note": "Refundable deposit · Credited if you proceed",
+    "tagline": "Yes or No, Before You Commit",
+    "features": [
+      "GCC opportunity landscape assessment",
+      "Procurement cycle mapping for your sector",
+      "Route to market and channel risk analysis",
+      "Competitor positioning in-region",
+      "Go/No-Go recommendation with rationale",
+      "60-minute debrief call with Scott"
+    ]
+  },
+  "launchpad": {
+    "price": "$8,000",
+    "note": "Fixed fee · 50% back if the deliverables slip",
+    "tagline": "The 90-day build for owners whose market has flattened",
+    "features": [
+      "Full route to market architecture",
+      "Qualified distributor pipeline (scored & ranked)",
+      "EPC contractor access with warm introductions",
+      "ADNOC / Aramco vendor approval navigation",
+      "90-day go-to-market execution plan",
+      "First tender submitted by day 90"
+    ]
+  },
+  "fractional": {
+    "price": "From £8,000/mo",
+    "note": "No lock-in · 30 days notice, no exit fee",
+    "tagline": "Embedded Execution — Monthly",
+    "features": [
+      "Embedded weekly commercial execution",
+      "End-to-end pipeline ownership & CRM",
+      "In-region representation & meetings",
+      "Monthly board reporting on every deal",
+      "Tender strategy and bid submission",
+      "Direct access to 30 years of closed-deal intel"
+    ]
+  }
+}

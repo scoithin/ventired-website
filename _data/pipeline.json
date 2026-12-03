@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "client": "Rheinmetall",
+      "project": "Small project win in SA",
+      "country": "South Africa",
+      "note": "Active Engagement",
+      "status": "won",
+      "status_label": "Won",
+      "order": 4,
+      "show_homepage": true
+    },
+    {
+      "client": "Ringcraft",
+      "project": "Win more long cycle deals",
+      "country": "UAE",
+      "note": "Sales Coaching",
+      "status": "live",
+      "status_label": "Live",
+      "order": 2,
+      "show_homepage": true
+    },
+    {
+      "client": "Aquelon",
+      "project": "Drinking fountains, bottle fillers, hygiene stations and emergency showers for the GCC.",
+      "country": "UAE",
+      "note": "GCC Water Infrastructure re-branding",
+      "status": "live",
+      "status_label": "Live",
+      "order": 3,
+      "show_homepage": true
+    },
+    {
+      "client": "Defence Contractor",
+      "project": "New project closed won",
+      "country": "Norway",
+      "note": "Building into a key account",
+      "status": "live",
+      "status_label": "Live",
+      "order": 1,
+      "show_homepage": true
+    }
+  ]
+}
