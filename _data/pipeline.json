@@ -11,22 +11,22 @@
       "show_homepage": true
     },
     {
-      "client": "Ringcraft",
-      "project": "Win more long cycle deals",
-      "country": "UAE",
-      "note": "Sales Coaching",
-      "status": "live",
-      "status_label": "Live",
+      "client": "Amazon",
+      "project": "UK Market win",
+      "country": "United Kingdom",
+      "note": "",
+      "status": "won",
+      "status_label": "Won",
       "order": 2,
       "show_homepage": true
     },
     {
-      "client": "Aquelon",
-      "project": "Drinking fountains, bottle fillers, hygiene stations and emergency showers for the GCC.",
-      "country": "UAE",
-      "note": "GCC Water Infrastructure re-branding",
-      "status": "live",
-      "status_label": "Live",
+      "client": "Defence Contractor",
+      "project": "New large testing equipment project",
+      "country": "United Kingdom",
+      "note": "",
+      "status": "won",
+      "status_label": "Won",
       "order": 3,
       "show_homepage": true
     },
@@ -35,8 +35,8 @@
       "project": "New project closed won",
       "country": "Norway",
       "note": "Building into a key account",
-      "status": "live",
-      "status_label": "Live",
+      "status": "won",
+      "status_label": "Won",
       "order": 1,
       "show_homepage": true
     }
